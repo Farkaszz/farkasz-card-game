@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cow Cards – High Card Duel</title>
+  <link rel="preload" href="assets/maskot.webp" as="image">
+  <link rel="preload" href="assets/special-cards.webp" as="image">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app">
+    <header class="topbar">
+      <h1>🐮 Cow Cards</h1>
+      <p class="subtitle">High Card Duel – Vercel-ready</p>
+    </header>
+
+    <main class="game">
+      <section class="scoreboard">
+        <div class="score">
+          <span>Sen</span>
+          <strong id="playerScore">0</strong>
+        </div>
+        <div class="round">
+          <span>Eldeki Kart</span>
+          <strong id="roundLeft">26</strong>
+        </div>
+        <div class="score">
+          <span>Bot</span>
+          <strong id="botScore">0</strong>
+        </div>
+      </section>
+
+      <section class="table">
+        <div class="hand">
+          <div id="playerCard" class="card back"></div>
+          <span class="label">Sen</span>
+        </div>
+        <button id="drawBtn" class="btn primary">Kart Çek</button>
+        <div class="hand">
+          <div id="botCard" class="card back"></div>
+          <span class="label">Bot</span>
+        </div>
+      </section>
+
+      <section class="log" id="log"></section>
+    </main>
+
+    <footer class="foot">
+      <button id="restartBtn" class="btn ghost">Yeniden Başlat</button>
+      <a href="https://vercel.com/new" target="_blank" rel="noopener" class="btn link">Vercel'e Dağıt</a>
+    </footer>
+  </div>
+
+  <template id="cowBadgeTpl">
+    <div class="cow-badge">
+      <img src="assets/maskot.webp" alt="Cow" />
+    </div>
+  </template>
+
+  <script src="app.js"></script>
+</body>
+</html>
